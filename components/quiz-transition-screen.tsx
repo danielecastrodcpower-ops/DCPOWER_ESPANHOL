@@ -15,7 +15,7 @@ export function QuizTransitionScreen({ onContinue }: QuizTransitionScreenProps) 
 
   const lines = [
     "¿Sabías esto?",
-    "La mayoría de las mujeres que llegan aquí ya intentaron algo.",
+    "La mayoría de las mujeres que llegan aquí ya han probado algo.",
     "Cuando el abdomen no responde, el problema casi nunca es falta de esfuerzo.",
     "En la mayoría de los casos, es falta de una activación correcta de las capas profundas."
   ]

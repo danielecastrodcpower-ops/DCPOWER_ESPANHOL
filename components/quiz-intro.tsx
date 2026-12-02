@@ -23,7 +23,7 @@ export function QuizIntro({ onStart }: QuizIntroProps) {
 
         {/* Titulo Principal */}
         <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-tight">
-          Descubre en 3 minutos por qué tu barriga sigue hacia afuera <span className="text-[#869b26]">(aunque entrenes o hagas dieta)</span>
+          Descubre en 3 minutos por qué tu barriga sigue hacia fuera <span className="text-[#869b26]">(aunque entrenes o hagas dieta)</span>
         </h1>
 
         {/* Subtexto */}
@@ -43,7 +43,7 @@ export function QuizIntro({ onStart }: QuizIntroProps) {
           </div>
           <div className="flex items-start gap-3">
             <span className="text-[#869b26] font-bold flex-shrink-0">&#10003;</span>
-            <span className="text-gray-300 text-sm md:text-base">Cómo hay mujeres recuperando su abdomen en 8-12 semanas (sin dietas estrictas ni horas de entrenamiento)</span>
+            <span className="text-gray-300 text-sm md:text-base">Cómo hay mujeres que están recuperando su abdomen en 8-12 semanas (sin dietas estrictas ni horas de entrenamiento)</span>
           </div>
         </div>
 
@@ -74,9 +74,9 @@ export function QuizIntro({ onStart }: QuizIntroProps) {
           </Button>
         </div>
 
-        {/* Quienes ya lo hicieron */}
+        {/* Quienes ya lo han hecho */}
         <div className="flex flex-col items-center gap-2 pt-4">
-          <span className="text-gray-500 text-sm uppercase tracking-wide">Quienes ya lo hicieron</span>
+          <span className="text-gray-500 text-sm uppercase tracking-wide">Quienes ya lo han hecho</span>
           <ChevronDown className="w-5 h-5 text-gray-500 animate-bounce" />
         </div>
       </div>

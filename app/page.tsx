@@ -47,9 +47,9 @@ export default function Home() {
             likes={1523}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "¡este diagnóstico me cambió la vida, lo recomiendo muchísimo!" },
+              { username: "danielefisio", text: "¡este diagnóstico me ha cambiado la vida, lo recomiendo muchísimo!" },
               { username: "mariacardoso", text: "por fin algo que funciona de verdad" },
-              { username: "analuiza", text: "empecé hoy y ya estoy emocionada con los resultados" },
+              { username: "analuiza", text: "he empezado hoy y ya estoy ilusionada con los resultados" },
             ]}
           />
         </>
@@ -66,8 +66,8 @@ export default function Home() {
               question="¿Cuál de estas imágenes se parece más a tu abdomen hoy?"
               explanation="Sé sincera. No hay respuestas correctas ni incorrectas… esto nos ayudará a personalizar tu plan."
               options={[
-                { label: "Pancita de embarazada (sin estar embarazada)", image: "/foto-1.webp" }, 
-                { label: "Delgada, pero con la pancita siempre hacia afuera", image: "/foto-2.webp" }, 
+                { label: "Barriguita de embarazada (sin estar embarazada)", image: "/foto-1.webp" }, 
+                { label: "Delgada, pero con la barriguita siempre hacia fuera", image: "/foto-2.webp" }, 
                 { label: "Entreno duro, pero el abdomen no se define", image: "/foto-3.webp" }, 
                 { label: "Barriga flácida y sin firmeza", image: "/foto-4.webp" }
               ]}
@@ -80,7 +80,7 @@ export default function Home() {
             comments={[
               { username: "danielefisio", text: "responde con calma, cada detalle importa" },
               { username: "mariacardoso", text: "vamos juntas en este camino" },
-              { username: "analuiza", text: "me encantó la experiencia del cuestionario" },
+              { username: "analuiza", text: "me ha encantado la experiencia del cuestionario" },
             ]}
           />
         </>
@@ -94,7 +94,7 @@ export default function Home() {
           <QuizHeader points={points} currentStep={currentStep} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizQuestion
-              question="¿Cuál es tu edad?"
+              question="¿Qué edad tienes?"
               explanation="Necesitamos saber tu rango de edad para calcular el tiempo de respuesta de tu abdomen"
               options={[
                 { label: "18-25 años" }, 
@@ -129,10 +129,10 @@ export default function Home() {
               question="¿QUÉ QUIERES CAMBIAR AHORA?"
               explanation="Elige lo que más te molesta de tu abdomen hoy."
               options={[
-                { label: "Afinar la cintura (se ve más ancha de lo que debería)" }, 
-                { label: "Reducir la barriga hacia afuera" }, 
-                { label: "Tener firmeza y sostén (la barriga se ve \"blanda\")" }, 
-                { label: "Mejorar la postura y el sostén" },
+                { label: "Afinar la cintura (parece más ancha de lo que debería)" }, 
+                { label: "Reducir la barriga que sobresale" }, 
+                { label: "Tener firmeza y sujeción (la barriga parece \"blanda\")" }, 
+                { label: "Mejorar la postura y la sujeción" },
                 { label: "Cerrar la diástasis/separación abdominal" },
                 { label: "Todas las anteriores" }
               ]}
@@ -144,7 +144,7 @@ export default function Home() {
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
               { username: "danielefisio", text: "elige lo que más te molesta" },
-              { username: "mariacardoso", text: "enfócate en el objetivo principal" },
+              { username: "mariacardoso", text: "céntrate en el objetivo principal" },
               { username: "analuiza", text: "cada cambio cuenta" },
             ]}
           />
@@ -164,8 +164,8 @@ export default function Home() {
               options={[
                 { label: "Entreno de 3 a 5 veces por semana, con constancia" }, 
                 { label: "Entreno 1 o 2 veces por semana (cuando puedo)" }, 
-                { label: "Entrené bastante, pero lo dejé hace un tiempo" }, 
-                { label: "Por ahora no entreno (o muy rara vez)" }
+                { label: "He entrenado mucho, pero lo dejé hace tiempo" }, 
+                { label: "Ahora mismo no entreno (o muy pocas veces)" }
               ]}
               onSelect={(answer) => handleAnswer("rotina_treino", answer)}
             />
@@ -190,15 +190,15 @@ export default function Home() {
           <QuizHeader points={points} currentStep={currentStep} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizMultiSelect
-              question="¿Cuáles de estos ya probaste para mejorar tu abdomen?"
-              explanation="Puedes marcar todas las que quieras: es importante para entender lo que NO funcionó"
+              question="¿Cuáles de estos has probado para mejorar tu abdomen?"
+              explanation="Puedes marcar todas las que quieras: es importante para entender lo que NO ha funcionado"
               options={[
                 { label: "Abdominales tradicionales" }, 
                 { label: "Ejercicios funcionales" }, 
                 { label: "Pilates o yoga" }, 
                 { label: "Correr/cardio intenso" },
                 { label: "Dieta estricta" },
-                { label: "Nunca hice nada específico para el abdomen" }
+                { label: "Nunca he hecho nada específico para el abdomen" }
               ]}
               onSelect={(answers) => {
                 setAnswers((prev) => ({ ...prev, tentativas_anteriores: answers.join(", ") }))
@@ -211,9 +211,9 @@ export default function Home() {
             likes={621}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "marca todo lo que ya probaste" },
+              { username: "danielefisio", text: "marca todo lo que hayas probado" },
               { username: "mariacardoso", text: "es importante conocer tu historial" },
-              { username: "analuiza", text: "eso ayuda a entender lo que no funcionó" },
+              { username: "analuiza", text: "eso ayuda a entender lo que no ha funcionado" },
             ]}
           />
         </>
@@ -230,8 +230,8 @@ export default function Home() {
               question="¿CON CUÁL DE ESTAS SITUACIONES TE IDENTIFICAS?"
               explanation="Sé honesta: esto define tu diagnóstico."
               options={[
-                { label: "Después del embarazo, mi abdomen no volvió a ser el mismo", subtitle: "Todavía tengo esa pancita, aunque ya bajé de peso" }, 
-                { label: "Soy delgada, pero mi barriga sobresale", subtitle: "Nunca queda realmente plana, y no es grasa" }, 
+                { label: "Después del embarazo, mi abdomen no ha vuelto a ser el mismo", subtitle: "Sigo teniendo esa barriguita, aunque ya he adelgazado" }, 
+                { label: "Soy delgada, pero mi barriga sobresale", subtitle: "Nunca está realmente plana, y no es grasa" }, 
                 { label: "Entreno con frecuencia, pero mi abdomen no se define", subtitle: "Mucho esfuerzo, cero resultados" }
               ]}
               onSelect={(answer) => handleAnswer("situacao", answer)}
@@ -241,7 +241,7 @@ export default function Home() {
             likes={712}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "me identifiqué mucho con una de estas" },
+              { username: "danielefisio", text: "me he identificado mucho con una de estas" },
               { username: "mariacardoso", text: "es importante conocer la causa raíz" },
               { username: "analuiza", text: "eso ayuda a personalizar el plan" },
             ]}
@@ -257,7 +257,7 @@ export default function Home() {
         const situacao = answers.situacao || ""
         
         // Opcao 1: Pos-gravidez
-        if (situacao === "Después del embarazo, mi abdomen no volvió a ser el mismo") {
+        if (situacao === "Después del embarazo, mi abdomen no ha vuelto a ser el mismo") {
           router.push("/resultado/pos-gravidez")
         } 
         // Opcao 2: Barriga projetada

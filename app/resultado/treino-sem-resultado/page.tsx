@@ -64,12 +64,12 @@ export default function TreinoSemResultadoPage() {
           <QuizHeader points={points} currentStep={9} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizQuestion
-              question="Cuanto más entrenas, tu abdomen tiende a quedar:"
+              question="Cuanto más entrenas, tu abdomen tiende a estar:"
               explanation="Observa cómo responde tu cuerpo a tu entrenamiento actual."
               options={[
                 { label: "Más fuerte/firme, pero nunca definido a la vista" }, 
-                { label: "Fuerte, pero todavía hacia afuera/inflado (nada estético)" }, 
-                { label: "Igual, con esa pancita que no se va con nada" },
+                { label: "Fuerte, pero todavía hacia fuera/hinchado (nada estético)" }, 
+                { label: "Igual, con esa barriguita que no se va con nada" },
                 { label: "Mejorando poco a poco (pero demasiado lento)" }
               ]}
               onSelect={(answer) => handleAnswer("resultado_treino", answer)}
@@ -79,8 +79,8 @@ export default function TreinoSemResultadoPage() {
             likes={967}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "fuerte pero inflado es típico de un entrenamiento mal hecho" },
-              { username: "mariacardoso", text: "a mí me pasaba, ahora cambió por completo" },
+              { username: "danielefisio", text: "fuerte pero hinchado es típico de un entrenamiento mal hecho" },
+              { username: "mariacardoso", text: "a mí me pasaba, ahora ha cambiado por completo" },
               { username: "analuiza", text: "la técnica correcta hace toda la diferencia" },
             ]}
           />
@@ -95,13 +95,13 @@ export default function TreinoSemResultadoPage() {
           <QuizHeader points={points} currentStep={10} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizQuestion
-              question="¿Sientes que te falta un especialista en abdomen femenino que te ayude a lograr el resultado?"
+              question="¿Sientes que te falta un especialista en abdomen femenino que te ayude a conseguir el resultado?"
               explanation="La orientación correcta hace toda la diferencia."
               options={[
                 { label: "Sí, cada profesional dice algo distinto (es confuso)" }, 
                 { label: "Faltan especialistas que entiendan DE VERDAD el abdomen femenino" }, 
                 { label: "Me siento insegura incluso con mi entrenador personal actual" },
-                { label: "Estoy conforme con la orientación que recibo" }
+                { label: "Estoy satisfecha con la orientación que recibo" }
               ]}
               onSelect={(answer) => handleAnswer("falta_especialista", answer)}
             />
@@ -126,7 +126,7 @@ export default function TreinoSemResultadoPage() {
           <QuizHeader points={points} currentStep={11} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizQuestion
-              question="¿YA SUPERASTE LA ETAPA DEL ENTRENAMIENTO GENÉRICO?"
+              question="¿YA HAS SUPERADO LA ETAPA DEL ENTRENAMIENTO GENÉRICO?"
               explanation="Un entrenamiento genérico rara vez resuelve problemas específicos."
               options={[
                 { label: "Sí, estoy buscando algo específico" }, 
@@ -163,13 +163,13 @@ export default function TreinoSemResultadoPage() {
                   src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js" 
                   strategy="lazyOnload"
                 />
-                <div id="ifr_6b0709c9ff246f9204aab063_wrapper" className="w-full max-w-[400px] mx-auto">
-                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b0709c9ff246f9204aab063_aspect">
+                <div id="ifr_6b108060252a972eacb9e379_wrapper" className="w-full max-w-[400px] mx-auto">
+                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b108060252a972eacb9e379_aspect">
                     <iframe
                       frameBorder={0}
                       allowFullScreen
-                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b0709c9ff246f9204aab063/v4/embed.html"
-                      id="ifr_6b0709c9ff246f9204aab063"
+                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b108060252a972eacb9e379/v4/embed.html"
+                      id="ifr_6b108060252a972eacb9e379"
                       style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%" }}
                       referrerPolicy="origin"
                     />

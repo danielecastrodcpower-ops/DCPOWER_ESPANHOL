@@ -42,8 +42,8 @@ export default function BarrigaProjetadaFunnel() {
               question="Incluso en reposo (relajada), tu barriga suele estar:"
               explanation="Sé honesta con lo que percibes."
               options={[
-                { label: "Hacia afuera (aunque soy delgada)" }, 
-                { label: "Dura e inflada (se ve hinchada)" }, 
+                { label: "Hacia fuera (aunque soy delgada)" }, 
+                { label: "Dura e hinchada (parece inflamada)" }, 
                 { label: "Blanda, sin sostén interno" }, 
                 { label: "Normal la mayor parte del tiempo" }
               ]}
@@ -54,8 +54,8 @@ export default function BarrigaProjetadaFunnel() {
             likes={834}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "la mía siempre estaba hacia afuera" },
-              { username: "mariacardoso", text: "pensé que solo me pasaba a mí" },
+              { username: "danielefisio", text: "la mía siempre estaba hacia fuera" },
+              { username: "mariacardoso", text: "pensaba que solo me pasaba a mí" },
               { username: "analuiza", text: "eso me molestaba muchísimo" },
             ]}
           />
@@ -70,8 +70,8 @@ export default function BarrigaProjetadaFunnel() {
           <QuizHeader points={points} currentStep={9} totalSteps={15} />
           <main className="min-h-screen pb-12">
             <QuizMultiSelect
-              question="¿Qué ya intentaste creyendo que el problema de tu barriga era grasa?"
-              explanation="Puedes marcar todo lo que ya probaste"
+              question="¿Qué has probado creyendo que el problema de tu barriga era grasa?"
+              explanation="Puedes marcar todo lo que hayas probado"
               options={[
                 { label: "Comer menos / recortar calorías" }, 
                 { label: "Hacer mucho cardio (correr, bici, elíptica...)" }, 
@@ -91,9 +91,9 @@ export default function BarrigaProjetadaFunnel() {
             likes={956}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "ya probé todo eso y nada funcionó" },
-              { username: "mariacardoso", text: "gasté dinero en termogénicos para nada" },
-              { username: "analuiza", text: "hice dieta tras dieta" },
+              { username: "danielefisio", text: "he probado todo eso y nada ha funcionado" },
+              { username: "mariacardoso", text: "me he gastado un dineral en termogénicos para nada" },
+              { username: "analuiza", text: "he hecho dieta tras dieta" },
             ]}
           />
         </>
@@ -114,7 +114,7 @@ export default function BarrigaProjetadaFunnel() {
                 { label: "\"Es solo postura\"" }, 
                 { label: "\"Son ideas tuyas\"" }, 
                 { label: "\"Es genética, no hay nada que hacer\"" },
-                { label: "Nunca lo escuché ni lo pensé" }
+                { label: "Nunca lo he oído ni lo he pensado" }
               ]}
               onSelect={(answer) => handleAnswer("frases_ouvidas", answer)}
             />
@@ -123,9 +123,9 @@ export default function BarrigaProjetadaFunnel() {
             likes={1087}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "lo escuché muchas veces y duele" },
+              { username: "danielefisio", text: "me lo han dicho muchísimas veces y duele" },
               { username: "mariacardoso", text: "la gente no lo entiende" },
-              { username: "analuiza", text: "no es exageración, es real" },
+              { username: "analuiza", text: "no son tonterías, es real" },
             ]}
           />
         </>
@@ -146,13 +146,13 @@ export default function BarrigaProjetadaFunnel() {
                   src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js" 
                   strategy="lazyOnload"
                 />
-                <div id="ifr_6b0709ac8b85862e8c5b3f78_wrapper" className="w-full max-w-[400px] mx-auto">
-                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b0709ac8b85862e8c5b3f78_aspect">
+                <div id="ifr_6b10801a2b9296fb3dd7066a_wrapper" className="w-full max-w-[400px] mx-auto">
+                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b10801a2b9296fb3dd7066a_aspect">
                     <iframe
                       frameBorder={0}
                       allowFullScreen
-                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b0709ac8b85862e8c5b3f78/v4/embed.html"
-                      id="ifr_6b0709ac8b85862e8c5b3f78"
+                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b10801a2b9296fb3dd7066a/v4/embed.html"
+                      id="ifr_6b10801a2b9296fb3dd7066a"
                       style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%" }}
                       referrerPolicy="origin"
                     />
@@ -175,7 +175,7 @@ export default function BarrigaProjetadaFunnel() {
             comments={[
               { username: "danielefisio", text: "este video lo explica todo" },
               { username: "mariacardoso", text: "míralo hasta el final, vale muchísimo la pena" },
-              { username: "analuiza", text: "ahora entendí lo que pasa" },
+              { username: "analuiza", text: "ahora entiendo lo que pasa" },
             ]}
           />
         </>

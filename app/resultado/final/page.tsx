@@ -42,7 +42,7 @@ export default function FinalPage() {
           
           {/* Headline */}
           <h1 className="text-xl font-bold text-white leading-tight mb-4">
-            TU ABDOMEN PASÓ POR LA MAYOR TRANSFORMACIÓN POSIBLE.{" "}
+            TU ABDOMEN HA PASADO POR LA MAYOR TRANSFORMACIÓN POSIBLE.{" "}
             <span className="text-[#869b26]">NECESITA UNA RECONSTRUCCIÓN REAL.</span>
           </h1>
           
@@ -76,7 +76,7 @@ export default function FinalPage() {
               </div>
             </div>
             <p className="text-gray-300 text-sm mt-3 italic leading-relaxed">
-              "Creé MAP precisamente para mujeres como tú. Porque me di cuenta de que ningún método tradicional atiende de verdad a estas mujeres."
+              "He creado MAP precisamente para mujeres como tú. Porque me di cuenta de que ningún método tradicional atiende de verdad a estas mujeres."
             </p>
           </div>
 
@@ -98,7 +98,7 @@ export default function FinalPage() {
               </div>
             </div>
             <p className="text-gray-300 text-sm mt-3 italic leading-relaxed">
-              "Tenía diástasis grado 2. En 8 semanas de MAP sentí lo que 2 años de fisioterapia no me dieron."
+              "Tenía diástasis grado 2. En 8 semanas de MAP he notado lo que 2 años de fisioterapia no me habían dado."
             </p>
           </div>
         </div>
@@ -124,7 +124,7 @@ export default function FinalPage() {
           
           {/* Descricao */}
           <p className="text-gray-400 text-sm leading-relaxed mb-4">
-            Creado para quienes pasaron por un embarazo y necesitan reconectar el abdomen de adentro hacia afuera.
+            Creado para quienes han pasado por un embarazo y necesitan reconectar el abdomen de dentro hacia fuera.
           </p>
 
           {/* 5. Lista de Beneficios */}
@@ -134,8 +134,8 @@ export default function FinalPage() {
               "12 semanas de entrenamiento progresivo y estructurado",
               "Técnicas de LPF, Bracing e Hipopresivos integradas",
               "Método para cerrar la diástasis, definir y reducir grasa",
-              "Sesiones de 10 a 20 min — sin equipo",
-              "Acceso inmediato desde el celular"
+              "Sesiones de 10 a 20 min — sin material",
+              "Acceso inmediato desde el móvil"
             ].map((benefit, index) => (
               <div key={index} className="flex items-start gap-2">
                 <Check className="w-4 h-4 text-[#869b26] flex-shrink-0 mt-0.5" />

@@ -14,7 +14,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Diagnóstico: El Abdomen de tus Sueños",
-  description: "Descubre qué te impide lograr el abdomen de tus sueños en 90 días",
+  description: "Descubre qué te impide conseguir el abdomen de tus sueños en 90 días",
   generator: "v0.app",
 }
 

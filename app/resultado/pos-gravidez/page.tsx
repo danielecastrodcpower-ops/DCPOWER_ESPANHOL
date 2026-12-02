@@ -48,7 +48,7 @@ export default function PosGravidezFunnel() {
                 { label: "Los dedos se hunden en el centro del abdomen al tocarlo" }, 
                 { label: "Pérdidas de orina al reír, toser o hacer esfuerzo" },
                 { label: "Dolor lumbar frecuente" },
-                { label: "Barriga siempre hacia afuera (parezco embarazada de 3-4 meses)" },
+                { label: "Barriga siempre hacia fuera (parezco embarazada de 3-4 meses)" },
                 { label: "No estoy segura de tener estas señales" }
               ]}
               onSelect={(selectedAnswers) => {
@@ -81,9 +81,9 @@ export default function PosGravidezFunnel() {
               question="¿Sabías que hacer ejercicios de forma incorrecta y sin activación puede empeorar tu abdomen?"
               explanation="Es más común de lo que imaginas."
               options={[
-                { label: "Sí, y me da miedo lastimarme" }, 
+                { label: "Sí, y me da miedo hacerme daño" }, 
                 { label: "No lo sabía" }, 
-                { label: "Nunca nadie me lo dijo" }, 
+                { label: "Nadie me lo había dicho nunca" }, 
                 { label: "Lo sospechaba, pero no estaba segura" }
               ]}
               onSelect={(answer) => handleAnswer("conhecimento_exercicios", answer)}
@@ -93,7 +93,7 @@ export default function PosGravidezFunnel() {
             likes={956}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "hice abdominales mal durante años" },
+              { username: "danielefisio", text: "he hecho abdominales mal durante años" },
               { username: "mariacardoso", text: "eso explica muchas cosas" },
               { username: "analuiza", text: "por eso mi barriga no mejoraba" },
             ]}
@@ -109,13 +109,13 @@ export default function PosGravidezFunnel() {
           <QuizHeader points={points} currentStep={10} totalSteps={16} />
           <main className="min-h-screen pb-12">
             <QuizQuestion
-              question="¿Alguna de estas frases ya pasó por tu cabeza?"
+              question="¿Alguna vez se te ha pasado por la cabeza alguna de estas frases?"
               explanation="Sé honesta: muchas mujeres se identifican con esto."
               options={[
                 { label: "\"Mi cuerpo nunca va a volver a ser el mismo después del embarazo\"" }, 
                 { label: "\"Me da miedo hacer mal los ejercicios y empeorar\"" }, 
                 { label: "\"No tengo tiempo para ocuparme de esto ahora (hijo pequeño, rutina pesada...)\"" }, 
-                { label: "\"Ya acepté que no voy a tener el abdomen que quería\"" },
+                { label: "\"Ya he aceptado que no voy a tener el abdomen que quería\"" },
                 { label: "Ninguna de estas" }
               ]}
               onSelect={(answer) => handleAnswer("pensamento_comum", answer)}
@@ -127,7 +127,7 @@ export default function PosGravidezFunnel() {
             comments={[
               { username: "danielefisio", text: "yo pensaba así hasta conocer el método" },
               { username: "mariacardoso", text: "no lo aceptes, tiene solución" },
-              { username: "analuiza", text: "cambié mi mentalidad y mi cuerpo" },
+              { username: "analuiza", text: "he cambiado mi mentalidad y mi cuerpo" },
             ]}
           />
         </>
@@ -143,7 +143,7 @@ export default function PosGravidezFunnel() {
             <QuizChatWithImage
               title="¿Hacemos una prueba rápida?"
               messages={[
-                "Si puedes, acuéstate en el piso ahora e intenta hacer un abdominal pequeño.",
+                "Si puedes, túmbate ahora en el suelo e intenta hacer un abdominal pequeño.",
                 "Con el abdomen contraído, fíjate si se \"levanta\" un cono/pirámide en el centro de la barriga, como en la imagen de abajo:"
               ]}
               image="/cone-abdomen.webp"
@@ -152,8 +152,8 @@ export default function PosGravidezFunnel() {
               options={[
                 { label: "Sí, aparece claramente" },
                 { label: "Aparece un poco" },
-                { label: "No logro notarlo" },
-                { label: "No pude hacer la prueba ahora" }
+                { label: "No consigo notarlo" },
+                { label: "Ahora no puedo hacer la prueba" }
               ]}
               onSelect={(answer) => handleAnswer("teste_cone", answer)}
             />
@@ -162,9 +162,9 @@ export default function PosGravidezFunnel() {
             likes={1234}
             topLikers={["danielefisio", "mariacardoso"]}
             comments={[
-              { username: "danielefisio", text: "esta prueba me cambió la vida" },
+              { username: "danielefisio", text: "esta prueba me ha cambiado la vida" },
               { username: "mariacardoso", text: "no sabía que eso era señal de diástasis" },
-              { username: "analuiza", text: "hice la prueba y descubrí que la tenía" },
+              { username: "analuiza", text: "he hecho la prueba y he descubierto que la tengo" },
             ]}
           />
         </>
@@ -185,13 +185,13 @@ export default function PosGravidezFunnel() {
                   src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js" 
                   strategy="lazyOnload"
                 />
-                <div id="ifr_6b0709eafec44108f556af12_wrapper" className="w-full max-w-[400px] mx-auto">
-                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b0709eafec44108f556af12_aspect">
+                <div id="ifr_6b10803cc2ae8d1995bad3b8_wrapper" className="w-full max-w-[400px] mx-auto">
+                  <div style={{ position: "relative", paddingTop: "177.77777777777777%" }} id="ifr_6b10803cc2ae8d1995bad3b8_aspect">
                     <iframe
                       frameBorder={0}
                       allowFullScreen
-                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b0709eafec44108f556af12/v4/embed.html"
-                      id="ifr_6b0709eafec44108f556af12"
+                      src="https://scripts.converteai.net/fb1ee993-6fc1-499d-92b5-6bfeab3e9ad5/players/6b10803cc2ae8d1995bad3b8/v4/embed.html"
+                      id="ifr_6b10803cc2ae8d1995bad3b8"
                       style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%" }}
                       referrerPolicy="origin"
                     />
@@ -214,7 +214,7 @@ export default function PosGravidezFunnel() {
             comments={[
               { username: "danielefisio", text: "este video lo explica todo" },
               { username: "mariacardoso", text: "míralo hasta el final, vale muchísimo la pena" },
-              { username: "analuiza", text: "ahora entendí lo que pasa" },
+              { username: "analuiza", text: "ahora entiendo lo que pasa" },
             ]}
           />
         </>

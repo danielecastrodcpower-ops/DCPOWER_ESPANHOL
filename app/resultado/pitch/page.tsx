@@ -51,9 +51,10 @@ export default function PitchPage() {
   // Formatar numero de telefone
   const formatPhoneNumber = (value: string) => {
     const numbers = value.replace(/\D/g, "")
-    if (numbers.length <= 2) return numbers
-    if (numbers.length <= 7) return `(${numbers.slice(0, 2)}) ${numbers.slice(2)}`
-    return `(${numbers.slice(0, 2)}) ${numbers.slice(2, 7)}-${numbers.slice(7, 11)}`
+    const digits = numbers.slice(0, 9)
+    if (digits.length <= 3) return digits
+    if (digits.length <= 6) return `${digits.slice(0, 3)} ${digits.slice(3)}`
+    return `${digits.slice(0, 3)} ${digits.slice(3, 6)} ${digits.slice(6)}`
   }
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -62,7 +63,7 @@ export default function PitchPage() {
   }
 
   const handlePhoneSubmit = () => {
-    if (phoneNumber.replace(/\D/g, "").length >= 10) {
+    if (phoneNumber.replace(/\D/g, "").length >= 9) {
       setAnswers((prev) => ({ ...prev, telefone: phoneNumber }))
       router.push("/resultado/final")
     }
@@ -77,10 +78,10 @@ export default function PitchPage() {
           <main className="min-h-screen pb-12">
             <QuizQuestion
               question="Si existiera un método que REALMENTE funciona, ¿cuánto tiempo al día podrías dedicarle?"
-              explanation="Sé realista: armaremos tu plan con base en esto"
+              explanation="Sé realista: montaremos tu plan a partir de esto"
               options={[
-                { label: "5-10 minutos (mi rutina es muy agitada)" }, 
-                { label: "15-20 minutos (puedo hacerme el tiempo)" }, 
+                { label: "5-10 minutos (mi día a día es muy ajetreado)" }, 
+                { label: "15-20 minutos (puedo sacar el tiempo)" }, 
                 { label: "30 minutos o más (tengo tiempo disponible)" }, 
                 { label: "Depende: si veo resultados rápido, hago lo que haga falta" }
               ]}
@@ -93,7 +94,7 @@ export default function PitchPage() {
             comments={[
               { username: "danielefisio", text: "unos pocos minutos al día ya marcan la diferencia" },
               { username: "mariacardoso", text: "lo importante es la constancia" },
-              { username: "analuiza", text: "con 15 min al día ya vi resultados" },
+              { username: "analuiza", text: "con 15 min al día ya he visto resultados" },
             ]}
           />
         </>
@@ -110,7 +111,7 @@ export default function PitchPage() {
               question="SI LO RESUELVES DE UNA VEZ POR TODAS, ¿CUÁL SERÍA EL IMPACTO?"
               explanation="Elige lo que mejor representa tu motivación"
               options={[
-                { label: "Más confianza y autoestima", subtitle: "Volver a sentirme bien frente al espejo" }, 
+                { label: "Más confianza y autoestima", subtitle: "Volver a sentirme bien delante del espejo" }, 
                 { label: "Usar la ropa que quiero", subtitle: "Dejar de esconder la barriga" }, 
                 { label: "Mejorar mi salud y postura", subtitle: "Sin dolor, sin molestias" }, 
                 { label: "Todo eso junto" }
@@ -124,7 +125,7 @@ export default function PitchPage() {
             comments={[
               { username: "danielefisio", text: "la autoestima cambia por completo" },
               { username: "mariacardoso", text: "poder usar cualquier ropa es liberador" },
-              { username: "analuiza", text: "la postura también mejoró muchísimo" },
+              { username: "analuiza", text: "la postura también ha mejorado muchísimo" },
             ]}
           />
         </>
@@ -237,9 +238,9 @@ export default function PitchPage() {
                       type="tel"
                       value={phoneNumber}
                       onChange={handlePhoneChange}
-                      placeholder="(00) 00000-0000"
+                      placeholder="600 000 000"
                       className="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-4 text-white text-lg placeholder:text-gray-500 focus:outline-none focus:border-[#869b26] focus:ring-1 focus:ring-[#869b26] transition-all"
-                      maxLength={16}
+                      maxLength={11}
                     />
                   </div>
 
@@ -256,9 +257,9 @@ export default function PitchPage() {
                   {/* Botao Continuar */}
                   <Button
                     onClick={handlePhoneSubmit}
-                    disabled={phoneNumber.replace(/\D/g, "").length < 10}
+                    disabled={phoneNumber.replace(/\D/g, "").length < 9}
                     className={`w-full py-6 rounded-xl text-white font-bold text-lg transition-all ${
-                      phoneNumber.replace(/\D/g, "").length >= 10
+                      phoneNumber.replace(/\D/g, "").length >= 9
                         ? "bg-[#869b26] hover:bg-[#6b7d1e]"
                         : "bg-gray-600 cursor-not-allowed opacity-50"
                     }`}
